@@ -1,0 +1,7 @@
+.barchart {
+    display: flex;
+    flex-direction: column; /* necessary to let the HTML elements be stacked on top of each other, rather than arranged horizontally */
+    align-items: flex-start; /* making everything align on the left */
+    margin-left: 200px;
+    padding-left: 2rem; 
+}
